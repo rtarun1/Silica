@@ -27,7 +27,7 @@
 [![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-blue)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 </div>
 
-![teaser](example/assets/teaser.png)
+![teaser](assets/teaser.png)
 
 ## 🛠️ Setup
 

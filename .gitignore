@@ -10,6 +10,7 @@
 /venv
 /cache
 /eval_results
+example/**/output
 __pycache__/
 output_vis/
 **/.ipynb_checkpoints/
